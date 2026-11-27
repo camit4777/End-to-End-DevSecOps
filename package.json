@@ -1,0 +1,14 @@
+{
+  "name": "end-to-end-devsecops",
+  "version": "1.0.0",
+  "description": "End-to-End DevSecOps application using GitHub Actions",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+
